@@ -21,6 +21,7 @@ python train_unet_globfire_seeds.py --seed 1
 ```
 
 ## Other notebooks
+- `globfire_unet_seeds_run.ipynb`: the 3-seed GlobFire runs and their outputs
 - `GFED5_weekly_log1p.ipynb`: weekly GFED U-Net, log1p(x/0.01) target
 - `GFED5_UNet_maryam_50ep.ipynb`: GFED5.1 U-Net, 50 epochs
 - `gfed5_peat_exploration.ipynb`: GFED5.1 peat exploration
