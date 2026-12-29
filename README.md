@@ -13,6 +13,8 @@ The model predicts whether a grid cell has more than 1 km² burned, 2 to 6 weeks
 | 5 | 0.132 | 0.151 | 0.141 | 0.141 |
 | 6 | 0.121 | 0.145 | 0.125 | 0.130 |
 
+**Note:** GlobFire data for 2020 and 2021 may be incomplete. Scored without those two years (models not retrained), mean BSS is 0.144, 0.125, 0.113, 0.102 and 0.090 for leads of 2 to 6 weeks.
+
 BSS above 0 means better than climatology (the usual seasonal pattern).
 
 Run one seed with:
